@@ -10,7 +10,7 @@ Implementación de un temporizador de cuenta regresiva en C utilizando llamadas 
 ### Compilación y Ejecución
 ```bash
 gcc -Wall SPE01_Almeida_Lenin.c -o temporizador
-./temporizador 5
+./temporizador 5 ```
 ---
 
 ## Respuestas a las Preguntas de Reflexión
