@@ -13,6 +13,8 @@ gcc -Wall SPE01_Almeida_Lenin.c -o temporizador
 ./temporizador 5
 ```
 ---
+**Evidencia de Ejecución:**
+<img width="977" height="311" alt="image" src="https://github.com/user-attachments/assets/b721592f-1d79-45cf-be50-51671d97833b" />
 
 ## Respuestas a las Preguntas de Reflexión
 
